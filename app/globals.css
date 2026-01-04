@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* =========================
+   ROOT THEME VARIABLES
+   ========================= */
+:root {
+  /* Base */
+  --background: #0b0f19;        /* Dark Navy */
+  --foreground: #e5e7eb;        /* Soft White */
+
+  /* Brand */
+  --primary: #f5c542;           /* Gold */
+  --primary-hover: #e6b800;
+  --secondary: #1f2937;         /* Dark Gray */
+
+  /* UI */
+  --card: #111827;
+  --border: #1f2937;
+  --muted: #9ca3af;
+
+  /* Status */
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+
+  /* Effects */
+  --glow: 0 0 12px rgba(245, 197, 66, 0.6);
+}
+
+/* =========================
+   TAILWIND THEME BINDINGS
+   ========================= */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+
+  --font-sans: "Inter", "Poppins", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+/* =========================
+   GLOBAL STYLES
+   ========================= */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
